@@ -2,9 +2,11 @@ services:
   - type: web
     name: ai-article-summarizer
     env: node
-    buildCommand: npm install && npm run build
+    buildCommand: ./build.sh
     staticPublishPath: ./dist
     envVars:
+      - key: NODE_VERSION
+        value: 18.17.0
       - key: VITE_RAPID_API_ARTICLE_KEY
         sync: false  # This will be set in Render dashboard
       - key: VITE_RAPID_API_ARTICLE_HOST
