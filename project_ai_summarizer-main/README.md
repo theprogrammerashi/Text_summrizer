@@ -25,14 +25,13 @@ A modern web application that uses AI to generate concise summaries of online ar
 
 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/ai-article-summarizer.git
-cd ai-article-summarizer
+git clone 
 ```
 
 2. Install dependencies
 ```bash
 npm install
-```
+
 
 3. Create a `.env` file in the root directory and add your RapidAPI key:
 ```env

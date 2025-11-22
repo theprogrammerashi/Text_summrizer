@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: ai-article-summarizer
+    env: node
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: VITE_RAPID_API_ARTICLE_KEY
+        sync: false  # This will be set in Render dashboard
+      - key: VITE_RAPID_API_ARTICLE_HOST
+        value: article-extractor-and-parser.p.rapidapi.com
+    routes:
+      - type: rewrite
+        source: "/*"
+        destination: "/index.html"
